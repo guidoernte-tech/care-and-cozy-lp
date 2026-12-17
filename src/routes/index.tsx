@@ -232,7 +232,7 @@ function PackageSection() {
         { name: "Meningo B", detail: "1 dose" },
         { name: "Meningo ACWY", detail: "1 dose" },
         { name: "Pentavalente", detail: "1 dose" },
-        { name: "Hepatite A INF", detail: "1 dose" },
+        { name: "Hepatite A INF", detail: "2 doses" },
         { name: "Tríplice Viral", detail: "2 doses" },
         { name: "Varicela", detail: "2 doses" },
       ],
